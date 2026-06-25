@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Bethel Vision Bible College">
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e8c547"/>
+      <stop offset="100%" stop-color="#c9a227"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Badge -->
+  <circle cx="60" cy="60" r="56" fill="#1a2744" stroke="url(#goldGrad)" stroke-width="3"/>
+
+  <!-- Open Bible -->
+  <path d="M28 52 C28 44 44 38 60 44 C76 38 92 44 92 52 L92 78 C92 86 76 92 60 86 C44 92 28 86 28 78 Z"
+        fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M60 44 L60 86" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Page lines -->
+  <line x1="38" y1="58" x2="52" y2="56" stroke="#c9a227" stroke-width="1.2" opacity="0.7"/>
+  <line x1="38" y1="64" x2="52" y2="62" stroke="#c9a227" stroke-width="1.2" opacity="0.7"/>
+  <line x1="38" y1="70" x2="52" y2="68" stroke="#c9a227" stroke-width="1.2" opacity="0.7"/>
+  <line x1="68" y1="56" x2="82" y2="58" stroke="#c9a227" stroke-width="1.2" opacity="0.7"/>
+  <line x1="68" y1="62" x2="82" y2="64" stroke="#c9a227" stroke-width="1.2" opacity="0.7"/>
+  <line x1="68" y1="68" x2="82" y2="70" stroke="#c9a227" stroke-width="1.2" opacity="0.7"/>
+
+  <!-- Cross above book -->
+  <rect x="56" y="28" width="8" height="18" fill="url(#goldGrad)" rx="1"/>
+  <rect x="50" y="33" width="20" height="7" fill="url(#goldGrad)" rx="1"/>
+
+  <!-- Vision ray -->
+  <path d="M60 22 L63 28 L57 28 Z" fill="#e8c547"/>
+</svg>
